@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Emmanuel Ibe | Video Editor</title>
+<meta name="description" content="Emmanuel Ibe is a freelance video editor in Nigeria. YouTube videos, Reels and Shorts, talking-head content, ads and documentary-style edits.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Emmanuel Ibe | Video Editor">
+<meta property="og:description" content="Video editing that people finish watching. See the showreel and selected work.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#08070d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top" id="brand"></a>
+    <nav aria-label="Sections"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main id="top">
+    <div class="hero">
+      <h1 id="headline"></h1>
+      <p class="lead" id="tagline"></p>
+      <div class="btns"><a class="btn primary" href="#work">Watch my work</a><a class="btn ghost" href="#contact">Start a project</a></div>
+    </div>
+    <div class="reel" id="reel"></div>
+    <section id="work"><h2>Selected work</h2><p class="intro">Grouped by type of project. Click any video to play it.</p><div id="categories"></div></section>
+    <section id="about"><div class="about"><div><h2>About</h2><div id="about-text"></div></div><dl id="facts"></dl></div></section>
+    <section id="services"><h2>Services</h2><p class="intro">What I can take off your plate.</p><div class="services" id="service-list"></div></section>
+    <section id="contact" class="contact">
+      <h2>Have a project in mind?</h2>
+      <p class="intro">Tell me what you're making and when you need it. I'm happy to do a short test edit so you can see if my style fits.</p>
+      <form id="contact-form" novalidate>
+        <div class="row">
+          <label>Name<input name="name" autocomplete="name" required maxlength="100"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="150"></label>
+        </div>
+        <label>Project details<textarea name="message" rows="5" required maxlength="3000"></textarea></label>
+        <label class="hp" aria-hidden="true">Company<input name="company" tabindex="-1" autocomplete="off"></label>
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="alt">Or email me directly: <a id="email-link" href="#"></a></p>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+</div>
+<dialog id="player" aria-label="Video player">
+  <button class="close" aria-label="Close video">&times;</button>
+  <div class="ratio"><iframe title="Video player" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
