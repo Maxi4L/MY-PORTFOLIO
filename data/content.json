@@ -1,0 +1,41 @@
+{
+  "name": "Emmanuel Ibe",
+  "headline": "Video editing that people finish watching.",
+  "tagline": "I'm Emmanuel, a freelance video editor in Nigeria. I cut YouTube videos, Reels and Shorts, talking-head content, ads and documentary-style pieces, with tight pacing and clear storytelling.",
+  "email": "mibe7769@gmail.com",
+  "showreel": { "title": "Showreel 2026", "note": "The best of my edits in under 90 seconds.", "url": "" },
+  "categories": [
+    { "name": "Short-form", "intro": "Reels, TikTok and YouTube Shorts.", "playlist": "", "items": [
+      { "title": "Short-form edit 1", "note": "Vertical, fast-paced, with subtitles.", "url": "" },
+      { "title": "Short-form edit 2", "note": "Repurposed from a long-form video.", "url": "" } ] },
+    { "name": "Talking-head", "intro": "Creator and educational videos built around a person on camera.", "playlist": "", "items": [
+      { "title": "Talking-head edit 1", "note": "Jump cuts, captions, b-roll.", "url": "" },
+      { "title": "Talking-head edit 2", "note": "Clean pacing and sound.", "url": "" } ] },
+    { "name": "Promo and ads", "intro": "Short videos that sell a product or a message.", "playlist": "", "items": [
+      { "title": "Promo video 1", "note": "Visuals, text and audio working together.", "url": "" },
+      { "title": "Ad video 1", "note": "A clear message in under 30 seconds.", "url": "" } ] },
+    { "name": "Documentary and educational", "intro": "Narrative-driven videos that explain something clearly.", "playlist": "", "items": [
+      { "title": "Documentary-style video 1", "note": "Voice-over, footage and structure.", "url": "" },
+      { "title": "Explainer video 1", "note": "Complex information made simple.", "url": "" } ] },
+    { "name": "AI video", "intro": "Generative AI footage edited into a finished story.", "playlist": "", "items": [
+      { "title": "Hamzry Utopia Challenge", "note": "A Nigerian utopia, made with AI visuals and edited by me.", "url": "" } ] }
+  ],
+  "about": [
+    "I've been editing for a year, working mostly on YouTube content and social media videos. I use CapCut, Adobe Premiere Pro and After Effects, and I add motion graphics when a video needs them.",
+    "I studied public health at Abia State University, so I'm used to turning complex information into something clear. That's why explainers, educational videos and documentaries are where I do my best work.",
+    "I'm also comfortable with AI-assisted video. I entered the Hamzry Utopia Challenge, a generative AI video contest, and edited the AI-generated scenes into a complete story."
+  ],
+  "facts": [
+    { "label": "Tools", "value": "CapCut, Adobe Premiere Pro, Adobe After Effects" },
+    { "label": "Formats", "value": "Long-form YouTube, Reels, TikTok, Shorts, talking-head, ads, documentary" },
+    { "label": "Based in", "value": "Umuahia, Abia State. Working with clients remotely." }
+  ],
+  "services": [
+    { "title": "YouTube editing", "text": "Long-form videos with clean cuts, sound design and pacing that holds attention." },
+    { "title": "Reels, TikTok and Shorts", "text": "Vertical edits with strong openings, subtitles and platform-ready timing." },
+    { "title": "Repurposing", "text": "Turning one long video into a set of short clips." },
+    { "title": "Talking-head and promo", "text": "Polished edits for creators, brands and small businesses." },
+    { "title": "Motion graphics", "text": "Animated titles, lower thirds and simple animations in After Effects." },
+    { "title": "AI-assisted video", "text": "Editing generative AI footage into a finished, watchable story." }
+  ]
+}
